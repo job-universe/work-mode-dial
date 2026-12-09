@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Remote vs Hybrid vs On-Site Jobs: Which Is Right for You? | Job Universe</title>
+<meta name="description" content="Spin the work-mode dial, take the 30-second quiz and find out whether remote, hybrid or on-site work fits your life. Guides and hiring companies from Job Universe.">
+<meta property="og:title" content="Remote vs Hybrid vs On-Site Jobs: Which Is Right for You?">
+<meta property="og:description" content="An interactive guide to choosing your work setup.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#1d2044;--paper:#f6f4ff;--card:#fff;--muted:#5a5d7e;--remote:#17b3a3;--hybrid:#7a5cff;--onsite:#ff7f3f;--accent:var(--hybrid);--tint:#ece8ff}
+body[data-mode=remote]{--accent:var(--remote);--tint:#d9f6f2}
+body[data-mode=hybrid]{--accent:var(--hybrid);--tint:#ece8ff}
+body[data-mode=onsite]{--accent:var(--onsite);--tint:#ffe9db}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{font-family:Figtree,system-ui,sans-serif;background:var(--paper);color:var(--ink);line-height:1.6;transition:background .5s}
+h1,h2,h3,.logo{font-family:'Bricolage Grotesque',Georgia,sans-serif;line-height:1.08;letter-spacing:-.02em}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+header{position:sticky;top:0;z-index:20;background:rgba(246,244,255,.9);backdrop-filter:blur(10px);border-bottom:1px solid #e1ddf5}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:66px;flex-wrap:wrap}
+.logo{font-weight:800;font-size:1.3rem;text-decoration:none;display:flex;align-items:center;gap:10px}
+.dots{display:flex;gap:3px}.dots i{width:12px;height:12px;border-radius:50%}
+.dots i:nth-child(1){background:var(--remote)}.dots i:nth-child(2){background:var(--hybrid)}.dots i:nth-child(3){background:var(--onsite)}
+nav{display:flex;gap:6px;align-items:center;flex-wrap:wrap}
+nav a{text-decoration:none;padding:8px 12px;border-radius:99px;font-weight:500;font-size:.95rem}
+nav a:hover{background:var(--tint)}
+nav a.cta{background:var(--ink);color:#fff}
+nav a.cta:hover{background:var(--accent)}
+.hero{padding:56px 0 40px;display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}
+.hero h1{font-size:clamp(2.4rem,6vw,4.4rem);font-weight:800}
+.hero h1 span{display:inline-block;padding:0 .18em;border-radius:.2em;background:var(--accent);color:#fff;transform:rotate(-2deg);transition:background .4s}
+.hero p.lead{font-size:1.15rem;color:var(--muted);margin:20px 0 26px;max-width:46ch}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;text-decoration:none;font-weight:600;padding:14px 22px;border-radius:14px;border:2px solid var(--ink);transition:transform .15s,background .2s,color .2s}
+.btn.solid{background:var(--ink);color:#fff}
+.btn:hover{transform:translateY(-3px);background:var(--accent);border-color:var(--accent);color:#fff}
+.dial{background:var(--card);border-radius:28px;padding:22px;box-shadow:0 18px 0 -8px var(--accent),0 24px 50px -20px rgba(29,32,68,.35);transition:box-shadow .4s}
+.seg{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;background:var(--tint);padding:6px;border-radius:16px;transition:background .4s}
+.seg button{font:600 .95rem Figtree,sans-serif;border:0;background:transparent;padding:11px 4px;border-radius:12px;cursor:pointer;color:var(--ink)}
+.seg button[aria-checked=true]{background:var(--accent);color:#fff;box-shadow:0 4px 12px -4px var(--accent)}
+.vibe{font-family:'Bricolage Grotesque',sans-serif;font-size:1.45rem;font-weight:600;margin:20px 0 6px;min-height:3.2em}
+.day{color:var(--muted);font-size:.95rem;min-height:3em}
+.meter{margin-top:14px}
+.meter div.row{display:flex;justify-content:space-between;font-size:.88rem;font-weight:600;margin-bottom:4px}
+.track{height:10px;background:var(--tint);border-radius:9px;overflow:hidden}
+.fill{height:100%;background:var(--accent);border-radius:9px;transition:width .7s cubic-bezier(.3,1.4,.5,1),background .4s}
+section{padding:56px 0}
+h2{font-size:clamp(1.9rem,4vw,2.9rem);font-weight:800;max-width:20ch}
+.sub{color:var(--muted);margin:12px 0 30px;max-width:56ch}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.card{background:var(--card);border-radius:24px;padding:26px;border-top:8px solid var(--c);transition:transform .2s,box-shadow .2s}
+.card:hover{transform:translateY(-6px);box-shadow:0 20px 40px -22px var(--c)}
+.card h3{font-size:1.5rem;margin-bottom:6px;color:var(--c)}
+.card .for{font-size:.92rem;color:var(--muted);margin-bottom:14px}
+.card ul{list-style:none;padding:0;font-size:.97rem}
+.card li{padding:5px 0 5px 26px;position:relative}
+.card li.y:before{content:"✓";position:absolute;left:0;color:var(--c);font-weight:800}
+.card li.n:before{content:"–";position:absolute;left:3px;color:#a0a3bd;font-weight:800}
+.quiz{background:var(--ink);color:#fff;border-radius:32px;padding:clamp(26px,5vw,52px)}
+.quiz h2{max-width:none}
+.q{display:none;margin-top:24px}.q.on{display:block}
+.q p{font-family:'Bricolage Grotesque',sans-serif;font-size:1.4rem;margin-bottom:14px}
+.opts{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.opts button{font:500 1rem Figtree,sans-serif;text-align:left;padding:16px;border-radius:16px;border:2px solid #4a4e86;background:transparent;color:#fff;cursor:pointer;transition:.2s}
+.opts button:hover{background:var(--accent);border-color:var(--accent)}
+.res{display:none;margin-top:24px}.res.on{display:block}
+.res h3{font-size:2rem;color:var(--accent)}
+.res p{margin:8px 0 18px;max-width:56ch;color:#d6d8f5}
+.res .btn{border-color:#fff;color:#fff}
+.again{background:none;border:0;color:#cfd2ff;text-decoration:underline;cursor:pointer;font:inherit;margin-left:10px}
+.prog{height:6px;background:#3a3e75;border-radius:6px;margin-top:20px}.prog i{display:block;height:100%;background:var(--accent);border-radius:6px;width:0;transition:width .4s}
+.links{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+.lk{display:block;text-decoration:none;background:var(--card);border-radius:22px;padding:26px;border:2px solid transparent;transition:.2s}
+.lk:hover{border-color:var(--accent);transform:translateY(-4px);box-shadow:0 18px 36px -24px var(--accent)}
+.lk h3{font-size:1.3rem;margin-bottom:6px}
+.lk p{color:var(--muted);font-size:.96rem}
+.lk b{display:inline-block;margin-top:12px;color:var(--accent)}
+footer{background:var(--ink);color:#d6d8f5;padding:44px 0 28px;margin-top:40px}
+.fg{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap}
+footer .logo{color:#fff;margin-bottom:8px}
+footer p{max-width:36ch;font-size:.95rem}
+.fl{display:flex;flex-direction:column;gap:6px}
+.fl a{text-decoration:none}.fl a:hover{color:#fff;text-decoration:underline}
+.copy{border-top:1px solid #3a3e75;margin-top:28px;padding-top:16px;font-size:.85rem}
+@media(max-width:860px){.hero{grid-template-columns:1fr}.cards,.links{grid-template-columns:1fr}.opts{grid-template-columns:1fr}nav a:not(.cta){display:none}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body data-mode="hybrid">
+<header><div class="wrap bar">
+<a class="logo" href="https://www.jobuniverse.in/home"><span class="dots"><i></i><i></i><i></i></span>Job Universe</a>
+<nav aria-label="Main">
+<a href="https://www.jobuniverse.in/home">Home</a>
+<a href="https://www.jobuniverse.in/companies">Companies</a>
+<a href="https://www.jobuniverse.in/blog/remote-vs-hybrid-vs-on-site-jobs-which-is-right-for-you">Full guide</a>
+<a class="cta" href="https://www.jobuniverse.in/contact">Contact us</a>
+</nav></div></header>
+
+<main>
+<div class="wrap hero">
+<div>
+<h1>Remote, hybrid or on-site: which one is <span id="word">you</span>?</h1>
+<p class="lead">Same salary, three very different Mondays. Spin the dial to feel what each setup is really like, then take the quiz to find your match.</p>
+<div class="btns">
+<a class="btn solid" href="#quiz">Take the 30-second quiz</a>
+<a class="btn" href="https://www.jobuniverse.in/blog/remote-vs-hybrid-vs-on-site-jobs-which-is-right-for-you">Read the full guide</a>
+</div></div>
+
+<div class="dial" aria-live="polite">
+<div class="seg" role="radiogroup" aria-label="Choose a work mode">
+<button role="radio" data-m="remote" aria-checked="false">🏡 Remote</button>
+<button role="radio" data-m="hybrid" aria-checked="true">🔀 Hybrid</button>
+<button role="radio" data-m="onsite" aria-checked="false">🏢 On-site</button>
+</div>
+<div class="vibe" id="vibe"></div>
+<div class="day" id="day"></div>
+<div id="meters"></div>
+</div></div>
+
+<section class="wrap" id="modes">
+<h2>Three setups, honestly compared</h2>
+<p class="sub">No hype. Just what each one gives you and what it quietly asks in return.</p>
+<div class="cards">
+<article class="card" style="--c:var(--remote)"><h3>Remote</h3><p class="for">Best for self-starters who write clearly.</p><ul>
+<li class="y">No commute, hours back every week</li><li class="y">Work from your best-focus spot</li><li class="y">Jobs beyond your city</li><li class="n">Can feel lonely</li><li class="n">Work and home blur together</li></ul></article>
+<article class="card" style="--c:var(--hybrid)"><h3>Hybrid</h3><p class="for">Best for people who want freedom and faces.</p><ul>
+<li class="y">Deep focus at home, ideas at the office</li><li class="y">Stay close to mentors</li><li class="y">A rhythm to your week</li><li class="n">Two setups to manage</li><li class="n">Office days fill up with meetings</li></ul></article>
+<article class="card" style="--c:var(--onsite)"><h3>On-site</h3><p class="for">Best for learners and people-powered thinkers.</p><ul>
+<li class="y">Clear line between work and home</li><li class="y">Quick answers, real teamwork</li><li class="y">Culture you can feel</li><li class="n">Commute eats energy</li><li class="n">Less room to flex your day</li></ul></article>
+</div></section>
+
+<section class="wrap" id="quiz">
+<div class="quiz">
+<h2>Which setup fits you?</h2>
+<p style="color:#cfd2ff;margin-top:10px">Three quick picks. No signup, no judgement.</p>
+<div class="prog"><i id="prog"></i></div>
+<div class="q on"><p>Your ideal Tuesday morning starts…</p><div class="opts"><button data-s="remote">With zero travel and a quiet desk</button><button data-s="onsite">With a bustling office and chai</button><button data-s="hybrid">Depends on the day</button><button data-s="hybrid">With a plan for both worlds</button></div></div>
+<div class="q"><p>When you're stuck on a problem, you…</p><div class="opts"><button data-s="onsite">Walk over and ask someone</button><button data-s="remote">Research it alone, then message</button><button data-s="hybrid">Think solo first, then discuss</button><button data-s="remote">Block two hours and dig in</button></div></div>
+<div class="q"><p>Right now, your career needs…</p><div class="opts"><button data-s="onsite">Mentors and fast learning</button><button data-s="remote">Autonomy and flexibility</button><button data-s="hybrid">A bit of both</button><button data-s="hybrid">Visibility without burnout</button></div></div>
+<div class="res" id="res"><h3 id="rt"></h3><p id="rp"></p>
+<a class="btn" href="https://www.jobuniverse.in/companies">Browse hiring companies</a><button class="again" id="again">Retake</button></div>
+</div></section>
+
+<section class="wrap">
+<h2>Keep going, your next step is one click away</h2>
+<p class="sub">Guides, jobs and a team that answers.</p>
+<div class="links">
+<a class="lk" href="https://www.jobuniverse.in/blog/remote-vs-hybrid-vs-on-site-jobs-which-is-right-for-you"><h3>Remote vs Hybrid vs On-Site Jobs</h3><p>The complete guide with pros, cons and a decision framework.</p><b>Read the guide →</b></a>
+<a class="lk" href="https://www.jobuniverse.in/blog/how-to-find-verified-jobs-in-india-2027"><h3>How to Find Verified Jobs in India</h3><p>Spot genuine openings and skip the scams.</p><b>Read the article →</b></a>
+<a class="lk" href="https://www.jobuniverse.in/companies"><h3>Companies hiring now</h3><p>Find teams that match your preferred work style.</p><b>See companies →</b></a>
+<a class="lk" href="https://www.jobuniverse.in/home"><h3>Explore Job Universe</h3><p>Browse opportunities across industries and setups.</p><b>Go to home →</b></a>
+</div>
+<p class="sub" style="margin-top:26px">Questions or feedback? <a href="https://www.jobuniverse.in/contact"><b>Talk to the Job Universe team</b></a>.</p>
+</section>
+</main>
+
+<footer><div class="wrap">
+<div class="fg">
+<div><div class="logo"><span class="dots"><i></i><i></i><i></i></span>Job Universe</div><p>Find work that fits your life, not just your resume.</p></div>
+<div class="fl"><a href="https://www.jobuniverse.in/home">Home</a><a href="https://www.jobuniverse.in/companies">Companies</a><a href="https://www.jobuniverse.in/contact">Contact</a></div>
+<div class="fl"><a href="https://www.jobuniverse.in/blog/remote-vs-hybrid-vs-on-site-jobs-which-is-right-for-you">Remote vs Hybrid vs On-Site</a><a href="https://www.jobuniverse.in/blog/how-to-find-verified-jobs-in-india-2027">Find verified jobs in India</a></div>
+</div>
+<div class="copy">© 2026 Job Universe. All rights reserved.</div></div></footer>
+
+<script>
+const D={
+remote:{w:'remote',v:'Your desk, your rules. Pyjama bottoms are a personal choice.',d:'7:30 wake up. 9:00 log in. The only traffic is your inbox.',m:[['Commute','0 min',0],['Flexibility','Very high',95],['Teamwork in person','Low',35],['Built-in structure','Low',30]]},
+hybrid:{w:'hybrid',v:'Focus at home, sparks at the office. The best of both, with a little planning.',d:'Tue to Thu you meet people. Mon and Fri you finish the deep work.',m:[['Commute','2–3 days',50],['Flexibility','High',70],['Teamwork in person','Good',70],['Built-in structure','Medium',60]]},
+onsite:{w:'on-site',v:'Leave the building, leave the work. Real people, real momentum.',d:'Chai, stand-ups, quick questions answered before they become messages.',m:[['Commute','Daily',100],['Flexibility','Low',25],['Teamwork in person','Excellent',95],['Built-in structure','High',90]]}};
+const R={remote:['You lean remote 🏡','You do your best work in quiet, plan your own day and love freedom. Look for companies with clear written communication and real trust.'],
+hybrid:['You lean hybrid 🔀','You want focus time and human time. Ask employers about fixed office days and how hybrid meetings run.'],
+onsite:['You lean on-site 🏢','You learn fast around people and like clear structure. Look for teams with strong mentoring and culture.']};
+const $=s=>document.querySelector(s);
+function show(m){
+ document.body.dataset.mode=m;const x=D[m];
+ $('#word').textContent=x.w;$('#vibe').textContent=x.v;$('#day').textContent=x.d;
+ document.querySelectorAll('.seg button').forEach(b=>b.setAttribute('aria-checked',b.dataset.m===m));
+ $('#meters').innerHTML=x.m.map(a=>`<div class="meter"><div class="row"><span>${a[0]}</span><span>${a[1]}</span></div><div class="track"><div class="fill" style="width:0"></div></div></div>`).join('');
+ requestAnimationFrame(()=>requestAnimationFrame(()=>document.querySelectorAll('.fill').forEach((f,i)=>f.style.width=x.m[i][2]+'%')));
+}
+document.querySelectorAll('.seg button').forEach(b=>b.onclick=()=>show(b.dataset.m));
+let sc,step;
+function reset(){sc={remote:0,hybrid:0,onsite:0};step=0;$('#prog').style.width='0';$('#res').classList.remove('on');document.querySelectorAll('.q').forEach((q,i)=>q.classList.toggle('on',i===0));}
+document.querySelectorAll('.q button').forEach(b=>b.onclick=()=>{
+ sc[b.dataset.s]++;step++;$('#prog').style.width=step*33.4+'%';
+ document.querySelectorAll('.q').forEach((q,i)=>q.classList.toggle('on',i===step));
+ if(step===3){const w=Object.keys(sc).sort((a,c)=>sc[c]-sc[a])[0];$('#rt').textContent=R[w][0];$('#rp').textContent=R[w][1];$('#res').classList.add('on');show(w);}
+});
+$('#again').onclick=reset;
+reset();show('hybrid');
+</script>
+</body>
+</html>
